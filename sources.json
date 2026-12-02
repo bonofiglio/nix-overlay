@@ -50,10 +50,10 @@
   },
   {
     "name": "google-chrome",
-    "version": "158.0.8127.89",
+    "version": "158.0.8127.108",
     "url": "https://dl.google.com/chrome/mac/universal/stable/GGRO/googlechrome.dmg",
     "source_root": "Google Chrome.app",
-    "sha256": "b7b8c9169275631c1065b865ba2e64bf0f620fa4e507b72c1b5abb5383d2b0f1"
+    "sha256": "3ac723865e954d488bb7ea8c1d6eb313ca8edce9346b61f942ca4fccaa0649a7"
   },
   {
     "name": "arc",
