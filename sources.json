@@ -57,10 +57,10 @@
   },
   {
     "name": "arc",
-    "version": "1.176.1,92241",
-    "url": "https://releases.arc.net/release/Arc-1.176.1-92241.zip",
+    "version": "1.177.0,92859",
+    "url": "https://releases.arc.net/release/Arc-1.177.0-92859.zip",
     "source_root": "Arc.app",
-    "sha256": "5a6e7a0cb3e36a5d1f2f44a8ac8cee775d1419af0cfa27f0c8e3a74dffb0bb30"
+    "sha256": "851ff5bbea02a07a02b9eb3647ee9313d396e0324f036fe2b05d7795ef32d938"
   },
   {
     "name": "openemu",
