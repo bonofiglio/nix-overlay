@@ -1,48 +1,13 @@
 [
   {
-    "name": "battery",
-    "version": "1.4.0",
-    "url": "https://github.com/actuallymentor/battery/releases/download/v1.4.0/battery-1.4.0-mac-arm64.zip",
-    "source_root": "battery.app",
-    "sha256": "4510a3c3fc772f57a1a7fa595604002458120b55b83364edb98b762d4e19ab14"
-  },
-  {
-    "name": "firefox",
-    "version": "162.0",
-    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0/mac/en-US/Firefox%20162.0.dmg",
-    "source_root": "Firefox.app",
-    "sha256": "5a4df3dcf430831b698bc5ba95a2bf607a05401aab25630223261e382bcdd536"
-  },
-  {
-    "name": "blender",
-    "version": "5.3.1",
-    "url": "https://download.blender.org/release/Blender5.3/blender-5.3.1-macos-arm64.dmg",
-    "source_root": "Blender.app",
-    "sha256": "06033f8b57a87dc29cd93ad0046cb9b8aabfdcc7f03414bf31d652670da7288f"
-  },
-  {
-    "name": "craft",
-    "version": "3.7.3",
-    "url": "https://res.craft.do/native/sparkle/Craft.dmg",
-    "source_root": "Craft.app",
-    "sha256": "8aea1f96ed26e84e3487ad0ba0ca4925729934900b7f50ee412be0a5de27e3f7"
+    "name": "openemu",
+    "version": "2.4.1",
+    "url": "https://github.com/OpenEmu/OpenEmu/releases/download/v2.4.1/OpenEmu_2.4.1.zip",
+    "source_root": "OpenEmu.app",
+    "sha256": "521ca1305c012d38f6f907f50399fefbf4e45a9bb8d9d4063157ffca78b217d4"
   },
   {
     "name": "ungoogled-chromium",
-    "version": "",
-    "url": "",
-    "source_root": "",
-    "sha256": ""
-  },
-  {
-    "name": "vlc",
-    "version": "3.0.24",
-    "url": "https://get.videolan.org/vlc/3.0.24/macosx/vlc-3.0.24-arm64.dmg",
-    "source_root": "VLC.app",
-    "sha256": "64a89d93cdd30b0e97131743e246373db82d6826ea882d265d46d74b136da2b7"
-  },
-  {
-    "name": "height",
     "version": "",
     "url": "",
     "source_root": "",
@@ -56,6 +21,20 @@
     "sha256": "6a061f8d62883d5a57366fa40be27493c03d0060aa4bf0371f581a4c3cae135d"
   },
   {
+    "name": "blender",
+    "version": "5.3.1",
+    "url": "https://download.blender.org/release/Blender5.3/blender-5.3.1-macos-arm64.dmg",
+    "source_root": "Blender.app",
+    "sha256": "06033f8b57a87dc29cd93ad0046cb9b8aabfdcc7f03414bf31d652670da7288f"
+  },
+  {
+    "name": "firefox",
+    "version": "162.0",
+    "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0/mac/en-US/Firefox%20162.0.dmg",
+    "source_root": "Firefox.app",
+    "sha256": "5a4df3dcf430831b698bc5ba95a2bf607a05401aab25630223261e382bcdd536"
+  },
+  {
     "name": "arc",
     "version": "1.177.0,92859",
     "url": "https://releases.arc.net/release/Arc-1.177.0-92859.zip",
@@ -63,10 +42,31 @@
     "sha256": "851ff5bbea02a07a02b9eb3647ee9313d396e0324f036fe2b05d7795ef32d938"
   },
   {
-    "name": "openemu",
-    "version": "2.4.1",
-    "url": "https://github.com/OpenEmu/OpenEmu/releases/download/v2.4.1/OpenEmu_2.4.1.zip",
-    "source_root": "OpenEmu.app",
-    "sha256": "521ca1305c012d38f6f907f50399fefbf4e45a9bb8d9d4063157ffca78b217d4"
+    "name": "height",
+    "version": "",
+    "url": "",
+    "source_root": "",
+    "sha256": ""
+  },
+  {
+    "name": "vlc",
+    "version": "3.0.24",
+    "url": "https://get.videolan.org/vlc/3.0.24/macosx/vlc-3.0.24-arm64.dmg",
+    "source_root": "VLC.app",
+    "sha256": "64a89d93cdd30b0e97131743e246373db82d6826ea882d265d46d74b136da2b7"
+  },
+  {
+    "name": "craft",
+    "version": "3.7.3",
+    "url": "https://res.craft.do/native/sparkle/Craft.dmg",
+    "source_root": "Craft.app",
+    "sha256": "8aea1f96ed26e84e3487ad0ba0ca4925729934900b7f50ee412be0a5de27e3f7"
+  },
+  {
+    "name": "battery",
+    "version": "1.4.0",
+    "url": "https://github.com/actuallymentor/battery/releases/download/v1.4.0/battery-1.4.0-mac-arm64.zip",
+    "source_root": "battery.app",
+    "sha256": "4510a3c3fc772f57a1a7fa595604002458120b55b83364edb98b762d4e19ab14"
   }
 ]
