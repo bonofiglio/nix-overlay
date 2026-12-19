@@ -1,10 +1,10 @@
 [
   {
-    "name": "battery",
-    "version": "1.4.0",
-    "url": "https://github.com/actuallymentor/battery/releases/download/v1.4.0/battery-1.4.0-mac-arm64.zip",
-    "source_root": "battery.app",
-    "sha256": "4510a3c3fc772f57a1a7fa595604002458120b55b83364edb98b762d4e19ab14"
+    "name": "height",
+    "version": "",
+    "url": "",
+    "source_root": "",
+    "sha256": ""
   },
   {
     "name": "firefox",
@@ -28,6 +28,13 @@
     "sha256": "480b8f1e2b265aead9e2cc21d9492ff0a4e80565e2c974581d4830866bf927d7"
   },
   {
+    "name": "openemu",
+    "version": "2.4.1",
+    "url": "https://github.com/OpenEmu/OpenEmu/releases/download/v2.4.1/OpenEmu_2.4.1.zip",
+    "source_root": "OpenEmu.app",
+    "sha256": "521ca1305c012d38f6f907f50399fefbf4e45a9bb8d9d4063157ffca78b217d4"
+  },
+  {
     "name": "ungoogled-chromium",
     "version": "",
     "url": "",
@@ -35,18 +42,11 @@
     "sha256": ""
   },
   {
-    "name": "vlc",
-    "version": "3.0.24",
-    "url": "https://get.videolan.org/vlc/3.0.24/macosx/vlc-3.0.24-arm64.dmg",
-    "source_root": "VLC.app",
-    "sha256": "64a89d93cdd30b0e97131743e246373db82d6826ea882d265d46d74b136da2b7"
-  },
-  {
-    "name": "height",
-    "version": "",
-    "url": "",
-    "source_root": "",
-    "sha256": ""
+    "name": "arc",
+    "version": "1.178.2,93916",
+    "url": "https://releases.arc.net/release/Arc-1.178.2-93916.zip",
+    "source_root": "Arc.app",
+    "sha256": "a170533dc8d01128e5bc89ccdcc8423067b47bc72047b1341ec55c9ac5d0ead8"
   },
   {
     "name": "google-chrome",
@@ -56,17 +56,17 @@
     "sha256": "670a56bce0c974532c5f4e73052cf2bfe966568c0c9b9f6e632434c4ff61feb8"
   },
   {
-    "name": "arc",
-    "version": "1.178.1,93817",
-    "url": "https://releases.arc.net/release/Arc-1.178.1-93817.zip",
-    "source_root": "Arc.app",
-    "sha256": "6ce6afc15c421285c9ab8e253e1b75327a73e331de7b287e8e6ab992e5e886e0"
+    "name": "vlc",
+    "version": "3.0.24",
+    "url": "https://get.videolan.org/vlc/3.0.24/macosx/vlc-3.0.24-arm64.dmg",
+    "source_root": "VLC.app",
+    "sha256": "64a89d93cdd30b0e97131743e246373db82d6826ea882d265d46d74b136da2b7"
   },
   {
-    "name": "openemu",
-    "version": "2.4.1",
-    "url": "https://github.com/OpenEmu/OpenEmu/releases/download/v2.4.1/OpenEmu_2.4.1.zip",
-    "source_root": "OpenEmu.app",
-    "sha256": "521ca1305c012d38f6f907f50399fefbf4e45a9bb8d9d4063157ffca78b217d4"
+    "name": "battery",
+    "version": "1.4.0",
+    "url": "https://github.com/actuallymentor/battery/releases/download/v1.4.0/battery-1.4.0-mac-arm64.zip",
+    "source_root": "battery.app",
+    "sha256": "4510a3c3fc772f57a1a7fa595604002458120b55b83364edb98b762d4e19ab14"
   }
 ]
